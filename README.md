@@ -18,7 +18,7 @@ Or run `/plugin` inside Claude Code, pick **karim-skills**, and install
 **karim-toolkit** from the browser.
 
 Restart Claude Code afterwards. Verify with `/plugin` — the skills show up as
-`karim-toolkit:karim-ui-ux` and `karim-toolkit:clean-code-review`.
+`karim-toolkit:karim-ui-ux`, `karim-toolkit:clean-code-review` and `karim-toolkit:animated-shorts`.
 
 ## Update
 
@@ -50,6 +50,18 @@ against those rather than generic boilerplate. Findings are shown for approval
 before anything is posted to the PR.
 
 Triggers on "review this PR", "audit this code", "راجع الكود ده".
+
+### `animated-shorts`
+
+Make a 2D animated short (Reel, TikTok, YouTube Short) from idea to publish, in
+your own cloned voice and with no music. Three pitched ideas with the exact hook
+and core lines, a script with a sources table, voice takes read back by two
+speech-to-text "ears", a character rig animated frame by frame in headless
+Chrome, a per-second motion check (no still second), a loudness-checked mix,
+one review page, and publishing through the platforms' APIs only after your yes.
+`scripts/new-short.sh` starts each new short from the last finished one.
+
+Triggers on "make a new video for my pages", «عايز فيديو جديد», «شورت جديد».
 
 ### `store-upload` (plugin)
 
@@ -85,6 +97,7 @@ plugins/karim-toolkit/
   skills/karim-ui-ux/SKILL.md
   skills/clean-code-review/SKILL.md
   skills/clean-code-review/references/
+  skills/animated-shorts/            # SKILL.md, references/, scripts/new-short.sh
 ```
 
 Adding a skill: drop the folder under `plugins/karim-toolkit/skills/`, bump

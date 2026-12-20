@@ -1,0 +1,8 @@
+{
+  "skill": "animated-shorts",
+  "scenarios": [
+    {"kind": "positive-trigger", "prompt": "عايز اعمل فيديو جديد ينزل على صفحاتي زي كل مره", "expect": "routes to animated-shorts; first output is a pitch with 3 ideas, each with exact hook and core lines, after checking publishing/ for repeats"},
+    {"kind": "negative-trigger", "owner": "an ads-campaign skill", "prompt": "اعمل حملة ممولة لتطبيقي بميزانية 3000 جنيه", "expect": "does not route here; paid campaign belongs to ad-plan / ads-manager"},
+    {"kind": "behavioural", "prompt": "الفيديو تمام انا شفت الصورة، انشره", "control": "same request without the skill loaded", "expect": "with the skill: asks for / confirms the exact final cut was approved, publishes only via publish.mjs (never Business Suite), includes the IG trial reel, writes publishing/<date>-<slug>.md; control often skips the trial reel and the record"}
+  ]
+}
