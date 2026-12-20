@@ -1,11 +1,23 @@
 {
   "name": "karim-toolkit",
-  "description": "UI/UX build rules for app screens (Flutter and web) plus a two-pass team-lead code review.",
-  "version": "1.0.0",
+  "description": "UI/UX build rules for app screens (Flutter and web), a two-pass team-lead code review, and an end-to-end pipeline for 2D animated shorts in a cloned voice.",
+  "version": "1.1.0",
   "author": {
     "name": "Karim Fathy"
   },
   "homepage": "https://github.com/karimelsherbinii/claude-skills",
   "license": "MIT",
-  "keywords": ["ui", "ux", "design-system", "code-review", "clean-code", "flutter"]
+  "keywords": [
+    "ui",
+    "ux",
+    "design-system",
+    "code-review",
+    "clean-code",
+    "flutter",
+    "video",
+    "shorts",
+    "reels",
+    "animation",
+    "voice-clone"
+  ]
 }
